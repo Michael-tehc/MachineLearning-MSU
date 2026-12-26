@@ -8,3 +8,14 @@
    - Tasks: classification.
 - [`faithful.csv`](./faithful.csv): Old Faithful geyser eruptions (durations and waiting times in minutes). A similar dataset is available in Azzalini, A., and A. W. Bowman. 1990. “A Look at Some Data on the Old Faithful Geyser.” Applied Statistics 39 (3): 357. https://doi.org/10.2307/2347385.
    - Tasks: clustering.
+- [`titanic.csv`](./titanic.csv): classify Titanic passengers (survuved or didn't survive), each row is a passenger.
+   - Features:
+     - `Survived: bool`: whether the person survived;
+     - `Pclass in {1,2,3}`: ticket class;
+     - `Name: str`: name of the passenger;
+     - `Sex: {male, female}`;
+     - `Age: int`: age in years;
+     - `Fare: float`: passenger fare;
+     - `SibSp: int`: number of siblings/spouses aboard the Titanic;
+     - `Parch: int`: number of parents/children aboard the Titanic;
+   - More info: https://www.kaggle.com/datasets/yasserh/titanic-dataset.
